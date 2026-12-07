@@ -17,13 +17,13 @@ Terraform building block managing Azure DevOps groups and their memberships.
 
 The following requirements are needed by this module:
 
-- <a name="requirement_azuredevops"></a> [azuredevops](#requirement\_azuredevops) (>= 1.11.0)
+- <a name="requirement_azuredevops"></a> [azuredevops](#requirement\_azuredevops) (1.16.0)
 
 ## Providers
 
 The following providers are used by this module:
 
-- <a name="provider_azuredevops"></a> [azuredevops](#provider\_azuredevops) (>= 1.11.0)
+- <a name="provider_azuredevops"></a> [azuredevops](#provider\_azuredevops) (1.16.0)
 
 ## Required Inputs
 
@@ -123,9 +123,9 @@ Description: List of members added to the Azure DevOps group.
 
 The following resources are used by this module:
 
-- [azuredevops_group.this](https://registry.terraform.io/providers/microsoft/azuredevops/latest/docs/resources/group) (resource)
-- [azuredevops_group_membership.this](https://registry.terraform.io/providers/microsoft/azuredevops/latest/docs/resources/group_membership) (resource)
-- [azuredevops_project.this](https://registry.terraform.io/providers/microsoft/azuredevops/latest/docs/data-sources/project) (data source)
+- [azuredevops_group.this](https://registry.terraform.io/providers/microsoft/azuredevops/1.16.0/docs/resources/group) (resource)
+- [azuredevops_group_membership.this](https://registry.terraform.io/providers/microsoft/azuredevops/1.16.0/docs/resources/group_membership) (resource)
+- [azuredevops_project.this](https://registry.terraform.io/providers/microsoft/azuredevops/1.16.0/docs/data-sources/project) (data source)
 
 ## Usage
 
